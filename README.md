@@ -86,7 +86,8 @@ Optionally press A to apply an Appearance, then save the design.
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
-[EXP 2.1 DRAWING.pdf](https://github.com/user-attachments/files/35605694/EXP.2.1.DRAWING.pdf)
+<img width="1251" height="873" alt="Screenshot 2026-11-30 155436" src="https://github.com/user-attachments/assets/74430e15-529b-4903-aab6-3184247f81f6" />
+
 
 
 ## RESULT: 
